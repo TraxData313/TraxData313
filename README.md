@@ -25,16 +25,16 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=VjUMIOaCiOI">
+        <img src="https://raw.githubusercontent.com/TraxData313/TraxData313/main/assets/facelab_video_short.jpg" width="100%" alt="Watch the short FaceLab video on YouTube">
+      </a><br>
+      <b><a href="https://www.youtube.com/watch?v=VjUMIOaCiOI">Watch the short video</a></b>
+    </td>
+    <td align="center" width="50%">
       <a href="https://www.youtube.com/watch?v=4i7mU2tM0zE">
         <img src="https://raw.githubusercontent.com/TraxData313/TraxData313/main/assets/facelab_video_full.jpg" width="100%" alt="Watch the full FaceLab video on YouTube">
       </a><br>
       <b><a href="https://www.youtube.com/watch?v=4i7mU2tM0zE">Watch the full video</a></b>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=VjUMIOaCiOI">
-        <img src="https://raw.githubusercontent.com/TraxData313/TraxData313/main/assets/facelab_video_short.jpg" width="100%" alt="Watch the short FaceLab video on YouTube">
-      </a><br>
-      <b><a href="https://www.youtube.com/watch?v=VjUMIOaCiOI">Watch the short one</a></b>
     </td>
   </tr>
   <tr>
