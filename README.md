@@ -1,11 +1,9 @@
 <div align="center">
 
-# ✝️ The one thing worth reading here
+<h1>✝️ The one thing worth reading here<br>
+<sub><a href="https://github.com/TraxData313/The_Ghospel_of_Jesus_Christ">The Gospel of Jesus Christ</a>&nbsp;· <a href="https://github.com/TraxData313/Blagovestieto_na_Isus_Hristos">Благовестието на Исус Христос</a></sub></h1>
 
-**[The Gospel of Jesus Christ](https://github.com/TraxData313/The_Ghospel_of_Jesus_Christ)** &nbsp;·&nbsp;
-**[Благовестието на Исус Христос](https://github.com/TraxData313/Blagovestieto_na_Isus_Hristos)**
-
-*Saved from what, and how — in plain verses. Read it at least once in your lifetime.*
+<h3><i>Saved from what, and how — in plain verses. Read it at least once in your lifetime.</i></h3>
 
 </div>
 
