@@ -13,8 +13,6 @@
 
 ## ⚔️ Bannerlord mods
 
-<sub>All of them in one place: <a href="https://www.nexusmods.com/profile/aggeorgiev233/mods?gameId=3174"><b>my mods on Nexus</b></a>.</sub>
-
 <table>
   <tr>
     <td align="center" colspan="2">
@@ -81,6 +79,8 @@
 - **[Better Skirmisher Separation](https://github.com/TraxData313/better-skirmisher-separation)** — tick Throwing Weapons and get real javelin skirmishers, not Legionaries with a pilum or two. ([Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/14214))
 - **[Item Chests](https://github.com/TraxData313/item-chests)** — named chests in your inventory: what's inside is never sold, eaten or equipped, but still weighs what it holds. ([Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/14215))
 - **[Keep Out of Battle](https://github.com/TraxData313/keep-out-of-battle)** — keep your surgeon, steward wife or any non-fighter out of land and naval battles. ([Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/14216))
+
+<sub>All of them in one place: <a href="https://www.nexusmods.com/profile/aggeorgiev233/mods?gameId=3174"><b>my mods on Nexus</b></a>.</sub>
 
 ## 🎙️ Abby — a voice for your AI, running at home
 
