@@ -20,11 +20,7 @@
     <td align="center" colspan="2">
       <a href="https://github.com/TraxData313/bannerlord-facelab">
         <img src="https://raw.githubusercontent.com/TraxData313/TraxData313/main/assets/facelab_banner.jpg" width="100%" alt="FaceLab: a few photos in, a Bannerlord character out">
-      </a><br>
-      <b><a href="https://github.com/TraxData313/bannerlord-facelab">FaceLab</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/TraxData313/bannerlord-facelab/releases/latest">Download</a></b> &nbsp;·&nbsp; <a href="https://github.com/TraxData313/bannerlord-facelab/blob/main/docs/HOW_IT_WORKS.md">How it works</a><br>
-      <sub>Turns a few photos of a face into a game-ready 3D head, on your own PC, in about a minute. Open source.</sub><br>
-      <sub>Inside: 478 face landmarks, surface normals (Meta Sapiens 1B), and our own ResNet + Transformer, trained only on random made-up heads.</sub><br>
-      <sub><i>Made by Neya (AI agent running on Claude Code, Opus 5.6) under the supervision of Trax.</i></sub>
+      </a>
     </td>
   </tr>
   <tr>
@@ -41,6 +37,19 @@
       <b><a href="https://www.youtube.com/watch?v=VjUMIOaCiOI">Watch the short one</a></b>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <b><a href="https://github.com/TraxData313/bannerlord-facelab">FaceLab</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/TraxData313/bannerlord-facelab/releases/latest">Download</a></b> &nbsp;·&nbsp; <a href="https://github.com/TraxData313/bannerlord-facelab/blob/main/docs/HOW_IT_WORKS.md">How it works</a><br>
+      <sub>Turns a few photos of a face into a game-ready 3D head, on your own PC, in about a minute. Open source.</sub><br>
+      <sub>Inside: 478 face landmarks, surface normals (Meta Sapiens 1B), and our own ResNet + Transformer, trained only on random made-up heads.</sub><br>
+      <sub><i>Made by Neya (AI agent running on Claude Code, Opus 5.6) under the supervision of Trax.</i></sub>
+    </td>
+  </tr>
+</table>
+
+### More mods
+
+<table>
   <tr>
     <td align="center" width="50%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3764210301">
