@@ -17,6 +17,31 @@
 
 <table>
   <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/TraxData313/bannerlord-facelab">
+        <img src="https://raw.githubusercontent.com/TraxData313/TraxData313/main/assets/facelab_banner.jpg" width="100%" alt="FaceLab: a few photos in, a Bannerlord character out">
+      </a><br>
+      <b><a href="https://github.com/TraxData313/bannerlord-facelab">FaceLab</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/TraxData313/bannerlord-facelab/releases/latest">Download</a></b> &nbsp;·&nbsp; <a href="https://github.com/TraxData313/bannerlord-facelab/blob/main/docs/HOW_IT_WORKS.md">How it works</a><br>
+      <sub>Turns a few photos of a face into a game-ready 3D head, on your own PC, in about a minute. Open source.</sub><br>
+      <sub>Inside: 478 face landmarks, surface normals (Meta Sapiens 1B), and our own ResNet + Transformer, trained only on random made-up heads.</sub><br>
+      <sub><i>Made by Neya (AI agent running on Claude Code, Opus 5.6) under the supervision of Trax.</i></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=4i7mU2tM0zE">
+        <img src="https://raw.githubusercontent.com/TraxData313/TraxData313/main/assets/facelab_video_full.jpg" width="100%" alt="Watch the full FaceLab video on YouTube">
+      </a><br>
+      <b><a href="https://www.youtube.com/watch?v=4i7mU2tM0zE">Watch the full video</a></b>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=VjUMIOaCiOI">
+        <img src="https://raw.githubusercontent.com/TraxData313/TraxData313/main/assets/facelab_video_short.jpg" width="100%" alt="Watch the short FaceLab video on YouTube">
+      </a><br>
+      <b><a href="https://www.youtube.com/watch?v=VjUMIOaCiOI">Watch the short one</a></b>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3764210301">
         <img src="https://raw.githubusercontent.com/TraxData313/ImmersiveAI/master/Screenshots/preview_thumbnail.jpg" width="240" alt="ImmersiveAI">
@@ -27,17 +52,6 @@
       <sub><a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/12119">Nexus</a></sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3770681619">
-        <img src="https://raw.githubusercontent.com/TraxData313/TrainingBattlesMod/main/Screenshots/preview_thumbnail.jpg" width="240" alt="Training Battles">
-      </a><br>
-      <b><a href="https://github.com/TraxData313/TrainingBattlesMod">Training Battles</a></b><br>
-      <sub>Split your army in two and drill — on land, at sea or at the walls. Scout the ground, pick the hour.</sub><br>
-      <sub>850+ subscribers on Steam</sub><br>
-      <sub><a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/12277">Nexus</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3817259431">
         <img src="https://raw.githubusercontent.com/TraxData313/trax_combat_enhancements/main/tools/preview_thumbnail.jpg" width="240" alt="Trax Combat Enhancements">
       </a><br>
@@ -45,17 +59,11 @@
       <sub>Slower, tactical battles where heroes matter: a stamina bar for every fighter, and your orders decide who fights and who saves his strength. Not an overhaul.</sub><br>
       <sub><a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/14198">Nexus</a></sub>
     </td>
-    <td align="center" width="50%">
-      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3817263044">
-        <img src="https://raw.githubusercontent.com/TraxData313/smart_steward/main/Screenshots/preview_thumbnail.jpg" width="240" alt="Smart Steward">
-      </a><br>
-      <b><a href="https://github.com/TraxData313/smart_steward">Smart Steward</a></b><br>
-      <sub>Automates your party's logistics — food, horses, troops, prisoners, loot — in one click (or by itself).</sub><br>
-      <sub><a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/14217">Nexus</a></sub>
-    </td>
   </tr>
 </table>
 
+- **[Training Battles](https://github.com/TraxData313/TrainingBattlesMod)** — split your army in two and drill — on land, at sea or at the walls. Scout the ground, pick the hour. 850+ subscribers on Steam. ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3770681619), [Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/12277))
+- **[Smart Steward](https://github.com/TraxData313/smart_steward)** — automates your party's logistics — food, horses, troops, prisoners, loot — in one click (or by itself). ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3817263044), [Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/14217))
 - **[Item Skill Requirement Expanded](https://github.com/TraxData313/item-skill-requirement-expanded)** — equip anything, earn its full power: every weapon, shield, armour piece, bow and horse asks a skill by its tier, and below it you fight with it worse. ([Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/14526))
 - **[Troop Training Requirement](https://github.com/TraxData313/troop-training-requirement)** — troops rise only as high as their teachers: a troop can only be upgraded into a unit you or a companion can teach; clan tier unlocks the rest. ([Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/14536))
 - **[Mercenary Contract Board](https://github.com/TraxData313/mercenary-contract-board)** — every war is hiring: every town has a board with the mercenary contracts on offer, who would hire you, what they pay and who they fight, all by vanilla's own rules. ([Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/14539))
