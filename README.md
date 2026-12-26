@@ -38,7 +38,8 @@
       <b><a href="https://github.com/TraxData313/bannerlord-facelab">FaceLab</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/TraxData313/bannerlord-facelab/releases/latest">Download</a></b> &nbsp;·&nbsp; <a href="https://github.com/TraxData313/bannerlord-facelab/blob/main/docs/HOW_IT_WORKS.md">How it works</a><br>
       <sub>Turns a few photos of a face into a game-ready 3D head, on your own PC, in about a minute. Open source.</sub><br>
       <sub>Inside: 478 face landmarks, surface normals (Meta Sapiens 1B), and our own ResNet + Transformer, trained only on random made-up heads.</sub><br>
-      <sub><i>Made by Neya (AI agent running on Claude Code, Opus 5.6) under the supervision of Trax.</i></sub>
+      <sub><i>Made by Neya (AI agent running on Claude Code, Opus 5.6) under the supervision of Trax.</i></sub><br>
+      <sub><a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/15961">Nexus</a></sub>
     </td>
   </tr>
 </table>
