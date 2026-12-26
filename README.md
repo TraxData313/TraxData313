@@ -1,6 +1,6 @@
 <div align="center">
 
-### ✝️ The one thing worth reading here
+# ✝️ The one thing worth reading here
 
 **[The Gospel of Jesus Christ](https://github.com/TraxData313/The_Ghospel_of_Jesus_Christ)** &nbsp;·&nbsp;
 **[Благовестието на Исус Христос](https://github.com/TraxData313/Blagovestieto_na_Isus_Hristos)**
